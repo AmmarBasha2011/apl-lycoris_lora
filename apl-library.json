@@ -1,0 +1,20 @@
+{
+  "name": "lycoris_lora",
+  "package": "lycoris_lora",
+  "version": "1.0.0",
+  "title": "مكتبة lycoris_lora — مكتبة lycoris للغة APL للغة APL",
+  "description": "مكتبة lycoris للغة APL. كلمات عربية للغة APL تلف حزمة lycoris.",
+  "entry": "lycoris_lora_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lycoris_lora"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lycoris_lora"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lycoris_lora"
+}
